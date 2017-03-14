@@ -1,10 +1,10 @@
 Set-up instructions:
 
 Delete old DB files and migrations files
-(ModdleEnv) H:\Moddle\moddle_project>python manage.py migrate
-(ModdleEnv) H:\Moddle\moddle_project>python manage.py createsuperuser
-(ModdleEnv) H:\Moddle\moddle_project>python manage.py migrate --run-syncdb
-(ModdleEnv) H:\Moddle\moddle_project>python manage.py makemigrations moddle
-(ModdleEnv) H:\Moddle\moddle_project>python populate_moddle.py
-(ModdleEnv) H:\Moddle\moddle_project>python manage.py makemigrations moddle
-(ModdleEnv) H:\Moddle\moddle_project>python manage.py runserver
+>python manage.py migrate
+>python manage.py createsuperuser
+>python manage.py migrate --run-syncdb
+>python manage.py makemigrations moddle
+>python populate_moddle.py
+>python manage.py makemigrations moddle
+>python manage.py runserver
