@@ -8,3 +8,5 @@ Delete old DB files and migrations files
 >python populate_moddle.py
 >python manage.py makemigrations moddle
 >python manage.py runserver
+
+[Sources](https://github.com/ambidextrous/Moddle/wiki/Sources)
